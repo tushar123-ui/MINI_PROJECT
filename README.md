@@ -1,2 +1,2 @@
 # NEW Mini Project 
-This projected by Tushar Gurupanch.
+This project was created by Tushar.
